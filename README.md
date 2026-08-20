@@ -1,0 +1,11 @@
+# dsh-scalp-wash · 头皮洗护
+
+## 工具
+
+- `scalp_wash`：头皮洗护：按参数返回头皮脱发护理方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-scalp-wash
+```
